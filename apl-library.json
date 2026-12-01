@@ -1,0 +1,20 @@
+{
+  "name": "babel",
+  "package": "babel",
+  "version": "1.0.0",
+  "title": "مكتبة babel — الترجمة والتدويل للغة APL",
+  "description": "الترجمة والتدويل. كلمات عربية للغة APL تلف حزمة babel.",
+  "entry": "babel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "babel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "babel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-babel"
+}
